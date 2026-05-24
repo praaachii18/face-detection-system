@@ -1,0 +1,11 @@
+# ─────────────────────────────────────────────────────────────
+#  Face Detection System — Python Dependencies
+#  Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# OpenCV — computer vision library (includes Haar Cascade XML files)
+opencv-python>=4.8.0
+
+# numpy is installed automatically as an OpenCV dependency,
+# but listed here for clarity
+numpy>=1.24.0
